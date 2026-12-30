@@ -69,3 +69,29 @@ main {
         grid-template-columns:1fr;
     }
 }
+#add-transaction{
+    background-color:white;
+    padding:20px;
+    border-radius:10px;
+    margin-top:30px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.08);
+}
+#transaction-form{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+}
+#transaction-form input,#transaction-form select {
+    padding:10px;
+    border:1px solid #cbd5e1;
+    border-radius:6px;
+    font-size:14px;
+}
+#transaction-form button{
+    background-color:#1e293b;
+    color:white;
+    border:none;
+    padding:10px 18px;
+    border-radius:6px;
+    cursor:pointer;
+}
